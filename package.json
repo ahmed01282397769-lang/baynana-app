@@ -1,0 +1,12 @@
+{
+  "name": "bainana-private-social",
+  "version": "1.0.0",
+  "description": "تطبيق سوشيال ميديا خاص ومقفل لشخصين فقط (صديقين) بدون مكتبات خارجية",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
